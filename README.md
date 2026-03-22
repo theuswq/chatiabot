@@ -1,6 +1,6 @@
 # 🤖 ChatIABot
 
-Um bot Discord profissional de Inteligência Artificial que pode ser ativado ou desativado em canais específicos. Desenvolvido com Python, arquitetura limpa e modular, pronto para portfólio.
+Um bot Discord profissional de Inteligência Artificial que pode ser ativado ou desativado em canais específicos. Desenvolvido com Python.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Discord.py](https://img.shields.io/badge/discord.py-2.3.2+-7289da.svg)
